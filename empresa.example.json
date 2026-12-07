@@ -1,0 +1,13 @@
+{
+    "empresa": "EMPRESA_EJEMPLO_SPA",
+    "cuenta_defecto": "3-01-05-01",
+    "cuenta_iva": "1-01-12-01",
+    "cuenta_proveedor": "2-01-04-07",
+    "mapeo_tipo_doc": {
+        "33": "01",
+        "34": "04"
+    },
+    "rut_a_cuenta": {
+        "76000000": "3-01-05-01"
+    }
+}

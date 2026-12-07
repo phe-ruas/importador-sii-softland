@@ -1,0 +1,33 @@
+# Entornos virtuales y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Compilaciones y ejecutables de PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Configuraciones reales y archivos de empresas (manteniendo solo plantillas de ejemplo)
+config.json
+*.json
+!config.example.json
+!empresa.example.json
+
+# Planillas, registros SII y archivos de salida reales
+*.xlsx
+*.xls
+*.csv
+
+# Archivos temporales y de sistema operativo
+.DS_Store
+Thumbs.db
+~$*
+.vscode/
+.idea/
