@@ -25,8 +25,10 @@ importador-sii-softland/
 ├── README.md
 ├── requirements.txt
 ├── etl.py
+├── cuenta.proveedores.example.xlsx
 ├── config.example.json
 └── empresa.example.json
+
 ```
 
 ### Estructura de Carpetas Operativa (Datos)
