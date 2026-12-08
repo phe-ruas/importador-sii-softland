@@ -24,6 +24,7 @@ config.json
 *.xlsx
 *.xls
 *.csv
+!cuenta.proveedores.example.xlsx
 
 # Archivos temporales y de sistema operativo
 .DS_Store
